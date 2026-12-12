@@ -1,6 +1,6 @@
 # Restart Required to Update: The Honest One-Line Popup
 
-> Restart required for an update that changes one icon: I waited until you had 40 unsaved tabs and a half-typed password - 'Later' and I'll pick your deadline.
+> Restart required for an update that changes one icon: I waited for 40 unsaved tabs and a half-typed password - click 'Later' and I'll return mid-presentation, five minutes before your deadline.
 
 An entry for the make.fun bounty "Restart Required to Update: The Honest One-Line Popup". The popup finally admits the truth: the update is trivial, the timing was chosen for maximum damage, and "Later" is not an escape — it just lets the popup pick an even worse moment. Running `main.ts` with Node writes the line to `/output/entry.txt`.
 
